@@ -1,4 +1,4 @@
-# Targets Formats
+# Target Formats
 
 Targets can be specified in the following formats:
 - Single IP:
