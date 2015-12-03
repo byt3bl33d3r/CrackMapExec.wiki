@@ -1,10 +1,15 @@
-## Using Credentials
+# Using Credentials
 
 The most basic way to test a set of of credentials across a network:
 
 With a plain-text password: 
 ```
 python crackmapexec.py 172.16.0.1/24 -u username -p password
+```
+
+**Note:** When using usernames or passwords that contain special symbols, wrap them in single quotes to make your shell interpret it as a string:
+```
+python crackmapexec.py 172.16.0.1/24 -u username -p 'Admin!123@'
 ```
 
 With a NTLM hash (Note: ```-H``` will always override ```-p```):
@@ -16,14 +21,8 @@ As of version 2.0 Kerberos is supported:
 ```
 python crackmapexec.py 172.16.0.1/24 -u username --kerb -k HEX_KEY
 ```
-# Dealing with complex passwords
 
-When using passwords that contain special symbols, wrap the password with single quotes to make your shell interpret it as a string:
-```
-python crackmapexec.py 172.16.0.1/24 -u username -p 'Admin!123@'
-```
-
-## Brute-Forcing SMB
+# Brute-Forcing SMB
 
 By specifying a file or a comma separated list of values with the ```-u```, ```-p``` and ```-H``` arguments, CrackMapExec will automatically brute-force SMB logins for all targets:
 
@@ -48,7 +47,7 @@ python crackmapexec.py 172.16.0.1/24 -u ~/file_containing_usernames -p ~/file_co
 python crackmapexec.py 172.16.0.1/24 -u ~/file_containing_usernames -H ~/file_containing_ntlm_hashes
 ```
 
-## Null Sessions
+# Null Sessions
 
 You can log in with a null session by using '' or ```guest``` as the username and/or password
 
