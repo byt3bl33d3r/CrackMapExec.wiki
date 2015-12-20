@@ -49,14 +49,10 @@ python crackmapexec.py 172.16.0.1/24 -u ~/file_containing_usernames -H ~/file_co
 
 # Null Sessions
 
-You can log in with a null session by using '' or ```guest``` as the username and/or password
+You can log in with a null session by using '' as the username and/or password
 
 Examples:
 
 ```
 python crackmapexec.py 172.16.0.1/24 -u '' -p ''
-```
-
-```
-python crackmapexec.py 172.16.0.1/24 -u guest -p guest
 ```
