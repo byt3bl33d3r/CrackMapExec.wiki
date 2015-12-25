@@ -6,7 +6,7 @@ Executing commands on a windows system requires Administrator credentials which 
 In the following example, we try to execute ```whoami``` on the target using the ```-x``` flag:
 
 ```
-~# sudo python crackmapexec.py 172.16.112.130 -u Administrator -p P@ssw0rd -x whoami
+~# python crackmapexec.py 172.16.112.130 -u Administrator -p P@ssw0rd -x whoami
 12-25-2015 13:04:14 [*] 172.16.112.130:445 is running Windows 10.0 Build 10240 (name:WIN10BOX) (domain:WIN10BOX)
 12-25-2015 13:04:15 [+] 172.16.112.130:445 Login successful WIN10BOX\Administrator:P@ssw0rd
 12-25-2015 13:04:16 [+] 172.16.112.130:445 Executed command via WMIEXEC
@@ -14,7 +14,7 @@ In the following example, we try to execute ```whoami``` on the target using the
 ```
 You can also directly execute PowerShell commands using the ```-X``` flag:
 ```
-~# sudo python crackmapexec.py 172.16.112.130 -u Administrator -p P@ssw0rd -X '$PSVersionTable'
+~# python crackmapexec.py 172.16.112.130 -u Administrator -p P@ssw0rd -X '$PSVersionTable'
 12-25-2015 15:35:10 [*] 172.16.112.130:445 is running Windows 10.0 Build 10240 (name:WIN10BOX) (domain:WIN10BOX)
 12-25-2015 15:35:10 [+] 172.16.112.130:445 Login successful WIN10BOX\Administrator:P@ssw0rd
 12-25-2015 15:35:15 [+] 172.16.112.130:445 Executed command via WMIEXEC
