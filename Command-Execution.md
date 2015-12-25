@@ -28,13 +28,6 @@ You can also directly execute PowerShell commands using the ```-X``` flag:
 12-25-2015 15:35:15 PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0...}
 12-25-2015 15:35:15 PSRemotingProtocolVersion      2.3
 ```
-#Execution Methods
-CrackMapExec can execute commands via 3 methods
-- smbexec
-- wmi
-- atexec
-
-You can specify which one to use with the ```--execm``` flag (the default method is WMI).
 
 
 
