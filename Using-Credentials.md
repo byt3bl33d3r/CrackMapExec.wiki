@@ -28,15 +28,15 @@ By specifying a file or a comma separated list of values with the ```-u```, ```-
 
 Examples:
 ```
-python crackmapexec.py 172.16.0.1/24 -u username1 -p password1,password2
+python crackmapexec.py 172.16.0.1/24 -u username1 -p password1 password2
 ```
 
 ```
-python crackmapexec.py 172.16.0.1/24 -u username1,username2 -p password1
+python crackmapexec.py 172.16.0.1/24 -u username1 username2 -p password1
 ```
 
 ```
-python crackmapexec.py 172.16.0.1/24 -u username1,username2 -H NT:LM,NT:LM
+python crackmapexec.py 172.16.0.1/24 -u username1 username2 -H LMHASH:NTHASH LMHASH:NTHASH
 ```
 
 ```
