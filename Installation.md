@@ -9,7 +9,7 @@ Kali (at the moment of writing) contains a very out of date Impacket package in 
 
 In the cloned CrackMapExec repo run ```pip install -r requirements.txt```
 
-###The "I don't want to risk breaking my kali install" method
+###The "I don't want to risk breaking my Kali install" method
 You're going to want to use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to install CME in a python [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs):
 
 ```
