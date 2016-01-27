@@ -3,7 +3,7 @@
 Depending on what distro you're using, install instructions vary. You will find the ones that I know work here.
 
 ##Kali Linux
-Kali (at the moment of writing) contains a very out of date impacket package in its repositories, therefore there are two methods of installing CME:
+Kali (at the moment of writing) contains a very out of date Impacket package in its repositories, therefore there are two methods of installing CME:
 
 ###The "I don't care about breaking stuff" method
 
