@@ -6,7 +6,7 @@ Additionally, if the account you're authenticating as has enough privileges, you
 
 The ```--mssql``` option, switches CME into **MSSQL Mode** : any additional option you now provide will be executed and/or enumerated through the MSSQL DB!
 
-In this example, we try and enumerate all availabe TCP Enabled MSSQL DBs on the network:
+In this example, we enumerate all availabe TCP Enabled MSSQL DBs on the network:
 ```
 #~ python crackmapexec.py 192.168.0.0/24 --mssql
 03-12-2016 18:56:42 SMB 192.168.0.103:445 DC1        [*] Windows 6.3 Build 9600 (name:DC1) (domain:LAB)
