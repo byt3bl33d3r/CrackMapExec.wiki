@@ -1,6 +1,6 @@
 #MSSQL Mode
 
-As of CME version 2.3, you're now able to discover, authenticate, execute queries and commands through TCP enabled MSSQL Databases!
+As of CME version 2.3, you're now able to discover, authenticate and execute queries through TCP enabled MSSQL Databases!
 
 Additionally, if the account you're authenticating as has enough privileges, you can execute commands on the system by using **xp_cmdshell** ! 
 
