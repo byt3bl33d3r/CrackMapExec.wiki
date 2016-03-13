@@ -22,7 +22,7 @@ In this example, we enumerate all availabe TCP Enabled MSSQL DBs on the network:
 03-12-2016 18:56:45 MSSQL 192.168.0.106:1433 WIN7BOX    InstanceName:SQLEXPRESS
 ```
 
-HA! As we can see from the output there's an MSSQL DB ripe for the pilfering available on 192.168.0.106! 
+HA! As we can see from the output there's a MSSQL DB ripe for the pilfering available on 192.168.0.106! 
 
 Lets say after using Responder we manage to only get a SQL Admin account hash which we are able to crack. This account has very limited access on machines but has Administrative access over MSSQL DBs.
 
