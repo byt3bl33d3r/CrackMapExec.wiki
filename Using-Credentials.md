@@ -12,7 +12,7 @@ python crackmapexec.py 172.16.0.1/24 -u username -p password
 python crackmapexec.py 172.16.0.1/24 -u username -p 'Admin!123@'
 ```
 
-With a NTLM hash (Note: ```-H``` will always override ```-p```):
+With a NTLM hash:
 ```
 python crackmapexec.py 172.16.0.1/24 -u username -H LMHASH:NTHASH
 ```
