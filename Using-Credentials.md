@@ -2,7 +2,7 @@
 
 The most basic way to test a set of of credentials across a network:
 
-With a plain-text password: 
+With a plaintext password: 
 ```
 python crackmapexec.py 172.16.0.1/24 -u username -p password
 ```
@@ -15,6 +15,11 @@ python crackmapexec.py 172.16.0.1/24 -u username -p 'Admin!123@'
 With a NTLM hash:
 ```
 python crackmapexec.py 172.16.0.1/24 -u username -H LMHASH:NTHASH
+```
+
+To authenticate using a credential stored in CME's database use the ```-id``` flag:
+```
+python crackmapexec.py 172.16.0.1/24 -id 1
 ```
 
 # Brute-Forcing SMB
