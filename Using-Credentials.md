@@ -17,14 +17,9 @@ With a NTLM hash (Note: ```-H``` will always override ```-p```):
 python crackmapexec.py 172.16.0.1/24 -u username -H LMHASH:NTHASH
 ```
 
-As of version 2.0 Kerberos is supported:
-```
-python crackmapexec.py 172.16.0.1/24 -u username --kerb -k HEX_KEY
-```
-
 # Brute-Forcing SMB
 
-By specifying a file or a comma separated list of values with the ```-u```, ```-p``` and ```-H``` arguments, CrackMapExec will automatically brute-force SMB logins for all targets:
+By specifying a file or multiple values with the ```-u```, ```-p``` and ```-H``` arguments, CrackMapExec will automatically brute-force SMB logins for all targets:
 
 Examples:
 ```
