@@ -3,12 +3,17 @@
 Depending on what distro you're using, install instructions vary. You will find the ones that I know work here.
 
 ##Kali Linux
-Before doing anything run:
+**Before doing anything:**
 ```
 apt-get install libssl-dev libffi-dev
 ```
 
-Kali (at the moment of writing) contains a very out of date Impacket package in its repositories, therefore there are two methods of installing CME:
+```cd``` into the cloned repository and run the following command to pull down the PowerSploit submodule:
+```
+#~ git submodule init && git submodule update --recursive
+```
+
+Kali (at the moment of writing) contains a very out of date Impacket package in its repositories, therefore there are two methods of installing CrackMapExec's python dependencies:
 
 ###The "I don't care about breaking stuff" method
 
@@ -25,9 +30,4 @@ You're going to want to use [virtualenvwrapper](https://virtualenvwrapper.readth
 (CME) ~# python crackmapexec.py --help
 ```
 
-##Pentoo
-
-Since Pentoo contains up to date packages, all you have to do is run
-```
-emerge crackmapexec
-```
+Finally, ```cd``` into the setup folder and run the ```setup_database.py``` script to initialize the database.
