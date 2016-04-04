@@ -10,7 +10,7 @@ apt-get install libssl-dev libffi-dev
 
 - **Initialize Sub-modules**
 
-```cd``` into the cloned repository and run the following command to pull down the PowerSploit submodule:
+```cd``` into the cloned repository and run the following command to pull down all sub-modules:
 ```
 #~ git submodule init && git submodule update --recursive
 ```
