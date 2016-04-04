@@ -2,7 +2,7 @@
 
 Depending on what distro you're using, install instructions vary. You will find the ones that I know work here.
 
-##Kali Linux
+##Kali Linux/Debian/Ubuntu
 ### Install Core Dependencies
 ```
 apt-get install libssl-dev libffi-dev
