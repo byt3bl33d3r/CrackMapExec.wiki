@@ -1,8 +1,11 @@
-#Installation
+##Installation
 
-Depending on what distro you're using, install instructions vary. You will find the ones that I know work here.
+1. [Kali/Debian/Ubuntu](#kalidebianubuntu)
+2. [Arch Linux](#arch-linux)
+3. [Windows](#windows)
 
-##Kali Linux/Debian/Ubuntu
+
+#Kali/Debian/Ubuntu
 - **Install Core Dependencies**
 ```
 apt-get install libssl-dev libffi-dev
@@ -29,3 +32,12 @@ Use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to
 - **Initialize the Database**
 
 ```cd``` into the setup folder and run the ```setup_database.py``` script to initialize the database.
+
+#Arch Linux
+*TO DO*
+
+
+#Windows
+Although running CME on Windows should be possible, it isn't officially supported
+
+*TO DO*
