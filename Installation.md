@@ -1,4 +1,4 @@
-##Installation
+#Installation
 
 1. [Kali/Debian/Ubuntu](#kalidebianubuntu)
 2. [Arch Linux](#arch-linux)
