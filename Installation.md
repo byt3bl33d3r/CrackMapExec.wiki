@@ -17,7 +17,7 @@ apt-get install libssl-dev libffi-dev
 
 - **Install Python Dependencies**
 
-Kali (at the moment of writing) contains a very out of date Impacket package in its repositories, therefore you're going to want to use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to install CME's dependencies in a python [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs):
+Use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to install CME's dependencies in a python [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs):
 
 ```
 ~# apt-get install virtualenvwrapper
