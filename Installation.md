@@ -8,7 +8,7 @@
 #Kali/Debian/Ubuntu
 - **Install Core Dependencies**
 ```
-apt-get install libssl-dev libffi-dev
+apt-get install libssl-dev libffi-dev python-dev
 ```
 
 - **Initialize Sub-modules**
