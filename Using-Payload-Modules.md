@@ -58,4 +58,6 @@ Module options are specified with the ```-o``` flag. All options are specified i
 
 Example: 
 
-```crackmapexec 192.168.10.11 -u Administrator -p 'P@ssw0rd' -M mimikatz -o COMMAND=privilege::debug```
+```
+crackmapexec 192.168.10.11 -u Administrator -p 'P@ssw0rd' -M mimikatz -o COMMAND=privilege::debug
+```
