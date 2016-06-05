@@ -4,27 +4,37 @@ The most basic way to test a set of of credentials across a network:
 
 With a plaintext password: 
 ```
-python crackmapexec.py 172.16.0.1/24 -u username -p password
+crackmapexec 172.16.0.1/24 -u username -p password
 ```
 
 **Note:** When using usernames or passwords that contain special symbols, wrap them in single quotes to make your shell interpret it as a string:
 ```
-python crackmapexec.py 172.16.0.1/24 -u username -p 'Admin!123@'
+crackmapexec 172.16.0.1/24 -u username -p 'Admin!123@'
+```
+#Passing-the-Hash
+CME supports authenticating using Passing-The-Hash attacks with the ```-H``` flag:
+
+```
+crackmapexec 172.16.0.1/24 -u username -H LMHASH:NTHASH
 ```
 
-With a NTLM hash:
 ```
-python crackmapexec.py 172.16.0.1/24 -u username -H LMHASH:NTHASH
+crackmapexec 172.16.0.1/24 -u username -H NTHASH
 ```
 
-To authenticate using a credential stored in CME's database use the ```-id``` flag:
+# Null Sessions
+
+You can log in with a null session by using '' as the username and/or password
+
+Examples:
+
 ```
-python crackmapexec.py 172.16.0.1/24 -id 1
+python crackmapexec.py 172.16.0.1/24 -u '' -p ''
 ```
 
 # Brute-Forcing SMB
 
-By specifying a file or multiple values with the ```-u```, ```-p``` and ```-H``` arguments, CrackMapExec will automatically brute-force SMB logins for all targets:
+By specifying a file or multiple values with the ```-u```, ```-p``` and ```-H``` arguments, CME will automatically brute-force SMB logins for all targets:
 
 Examples:
 ```
@@ -45,14 +55,4 @@ python crackmapexec.py 172.16.0.1/24 -u ~/file_containing_usernames -p ~/file_co
 
 ```
 python crackmapexec.py 172.16.0.1/24 -u ~/file_containing_usernames -H ~/file_containing_ntlm_hashes
-```
-
-# Null Sessions
-
-You can log in with a null session by using '' as the username and/or password
-
-Examples:
-
-```
-python crackmapexec.py 172.16.0.1/24 -u '' -p ''
 ```
