@@ -1,8 +1,7 @@
 # Using Credentials
 
-The most basic way to test a set of of credentials across a network:
+The most basic way to test a set of of credentials across a network using a plaintext password:
 
-With a plaintext password: 
 ```
 crackmapexec 172.16.0.1/24 -u username -p password
 ```
