@@ -1,32 +1,35 @@
 #Command Execution
-Executing commands on a windows system requires Administrator credentials which you must specify with the ```-u```, ```-p``` or ```-H``` flags.
+Executing commands on a windows system requires Administrator credentials. See the [Credential](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials) section for details on how to use credentials.
 
 **By default CrackMapExec tries to execute all commands via WMI.**
 
 In the following example, we try to execute ```whoami``` on the target using the ```-x``` flag:
 
 ```
-~# python crackmapexec.py 172.16.112.130 -u Administrator -p P@ssw0rd -x whoami
-12-25-2015 13:04:14 [*] 172.16.112.130:445 is running Windows 10.0 Build 10240 (name:WIN10BOX) (domain:WIN10BOX)
-12-25-2015 13:04:15 [+] 172.16.112.130:445 Login successful WIN10BOX\Administrator:P@ssw0rd
-12-25-2015 13:04:16 [+] 172.16.112.130:445 Executed command via WMIEXEC
-12-25-2015 13:04:16 win10box\administrator
+#~ crackmapexec 192.168.10.11 -u Administrator -p 'P@ssw0rd' -x whoami
+06-05-2016 14:34:35 CME          192.168.10.11:445 WIN7BOX         [*] Windows 6.1 Build 7601 (name:WIN7BOX) (domain:LAB)
+06-05-2016 14:34:35 CME          192.168.10.11:445 WIN7BOX         [+] LAB\Administrator:P@ssw0rd (Pwn3d!)
+06-05-2016 14:34:39 CME          192.168.10.11:445 WIN7BOX         [+] Executed command 
+06-05-2016 14:34:39 CME          192.168.10.11:445 WIN7BOX         lab\administrator
+06-05-2016 14:34:39 [*] KTHXBYE!
 ```
+
 You can also directly execute PowerShell commands using the ```-X``` flag:
 ```
-~# python crackmapexec.py 172.16.112.130 -u Administrator -p P@ssw0rd -X '$PSVersionTable'
-12-25-2015 15:35:10 [*] 172.16.112.130:445 is running Windows 10.0 Build 10240 (name:WIN10BOX) (domain:WIN10BOX)
-12-25-2015 15:35:10 [+] 172.16.112.130:445 Login successful WIN10BOX\Administrator:P@ssw0rd
-12-25-2015 15:35:15 [+] 172.16.112.130:445 Executed command via WMIEXEC
-12-25-2015 15:35:15 Name                           Value
-12-25-2015 15:35:15 ----                           -----
-12-25-2015 15:35:15 PSVersion                      5.0.10240.16384
-12-25-2015 15:35:15 WSManStackVersion              3.0
-12-25-2015 15:35:15 SerializationVersion           1.1.0.1
-12-25-2015 15:35:15 CLRVersion                     4.0.30319.42000
-12-25-2015 15:35:15 BuildVersion                   10.0.10240.16384
-12-25-2015 15:35:15 PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0...}
-12-25-2015 15:35:15 PSRemotingProtocolVersion      2.3
+#~ crackmapexec 192.168.10.11 -u Administrator -p 'P@ssw0rd' -X '$PSVersionTable'
+06-05-2016 14:36:06 CME          192.168.10.11:445 WIN7BOX         [*] Windows 6.1 Build 7601 (name:WIN7BOX) (domain:LAB)
+06-05-2016 14:36:06 CME          192.168.10.11:445 WIN7BOX         [+] LAB\Administrator:P@ssw0rd (Pwn3d!)
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         [+] Executed command 
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         Name                           Value
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         ----                           -----
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         CLRVersion                     2.0.50727.5420
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         BuildVersion                   6.1.7601.17514
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         PSVersion                      2.0
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         WSManStackVersion              2.0
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         PSCompatibleVersions           {1.0, 2.0}
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         SerializationVersion           1.1.0.1
+06-05-2016 14:36:10 CME          192.168.10.11:445 WIN7BOX         PSRemotingProtocolVersion      2.1
+06-05-2016 14:36:10 [*] KTHXBYE!
 ```
 
 
