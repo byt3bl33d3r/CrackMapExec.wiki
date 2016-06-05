@@ -5,7 +5,7 @@
 #Kali/Debian/Ubuntu
 - **Install Core Dependencies**
 ```
-apt-get install libssl-dev libffi-dev python-dev
+apt-get install -y libssl-dev libffi-dev python-dev build-essential
 ```
 
 - **Install CME**
