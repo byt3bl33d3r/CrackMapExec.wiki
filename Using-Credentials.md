@@ -32,7 +32,7 @@ Examples:
 
 ```
 crackmapexec 172.16.0.1/24 -u '' -p ''
-``
+```
 
 # Brute-Forcing SMB
 
