@@ -52,7 +52,7 @@ cmedb >
 
 ```
 
-## Admin crediantial(s) -> Host(s)
+## Admin credential(s) -> Host(s)
 By observing the previous output, you'll notice that the user ```Administrator``` has admin access on 3 hosts.
 To retrieve the host details simply specify the username of the account as an argument to the ```creds``` commmand:
 
@@ -93,7 +93,7 @@ Hosts:
 cmedb > 
 ```
  
-#Host(s) -> Admin credential(s)
+## Host(s) -> Admin credential(s)
 Like before, by observing the above output, you'll notice we have a credential set with admin access on all three hosts. To view this credential set, simply specify the host IP or hostname as an argument to the ```hosts``` command:
 ````
 cmedb > hosts 192.168.10.10
