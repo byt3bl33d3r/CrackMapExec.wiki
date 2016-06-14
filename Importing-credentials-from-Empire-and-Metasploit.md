@@ -53,6 +53,6 @@ Credentials:
 
 cmedb > 
 ```
-#Importing credentials from Metassploit
+#Importing credentials from Metasploit
 
 Coming Soon
