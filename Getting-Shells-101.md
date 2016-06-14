@@ -8,6 +8,7 @@ We can use the ```empire_exec``` module to execute an Empire Agent's initial sta
 ```
 (Empire: listeners) > set Name test
 (Empire: listeners) > set Host 192.168.10.3
+(Empire: listeners) > set Port 9090
 (Empire: listeners) > set CertPath data/empire.pem
 (Empire: listeners) > run
 (Empire: listeners) > list
@@ -16,7 +17,7 @@ We can use the ```empire_exec``` module to execute an Empire Agent's initial sta
 
   ID    Name              Host                                 Type      Delay/Jitter   KillDate    Redirect Target
   --    ----              ----                                 -------   ------------   --------    ---------------
-  1     test              https://192.168.10.3                 native    5/0.0                      
+  1     test              http://192.168.10.3:9090                 native    5/0.0                      
 
 (Empire: listeners) > 
 ```
