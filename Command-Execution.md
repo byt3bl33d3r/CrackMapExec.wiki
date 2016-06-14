@@ -1,7 +1,25 @@
 #Command Execution
-Executing commands on a windows system requires Administrator credentials. See the [Credential](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials) section for details on how to use credentials.
+Executing commands on a windows system requires Administrator credentials, CME automatically tells you if the credential set you're using has admin access to a host by appending '(Pwn3d!)' to the output when authentication is successful.
 
-**By default CrackMapExec tries to execute all commands via WMI.**
+See the [Credential](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials) section for details on how to use credentials.
+
+#Execution Methods
+
+CME has three different command execution methods:
+
+- ```wmiexec``` executes commands via WMI
+- ```smbexec``` executes commands by creating a service on the machine and running a batch file
+- ```atexec``` executes commands by scheduling a task with windows task scheduler and executing a batch file
+
+By default CME will fail over to a different execution method if one fails. It attempts to execute commands in the following order:
+
+1. ```wmiexec```
+2. ```smbexec```
+3. ```atexec```
+
+If you want to force CME to use only one execution method you can specify which one using the ```--exec-method``` flag.
+
+#Executing commands
 
 In the following example, we try to execute ```whoami``` on the target using the ```-x``` flag:
 
