@@ -8,14 +8,14 @@ See the [Credential](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Cred
 CME has three different command execution methods:
 
 - ```wmiexec``` executes commands via WMI
-- ```smbexec``` executes commands by creating a service on the machine and running a batch file
-- ```atexec``` executes commands by scheduling a task with windows task scheduler and executing a batch file
+- ```atexec``` executes commands by scheduling a task with windows task scheduler
+- ```smbexec``` executes commands by creating a service on the machine
 
 By default CME will fail over to a different execution method if one fails. It attempts to execute commands in the following order:
 
 1. ```wmiexec```
-2. ```smbexec```
-3. ```atexec```
+2. ```atexec```
+3. ```smbexec```
 
 If you want to force CME to use only one execution method you can specify which one using the ```--exec-method``` flag.
 
