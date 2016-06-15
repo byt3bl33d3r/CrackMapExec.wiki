@@ -9,7 +9,7 @@ CME has three different command execution methods:
 
 - ```wmiexec``` executes commands via WMI
 - ```atexec``` executes commands by scheduling a task with windows task scheduler
-- ```smbexec``` executes commands by creating a service on the machine
+- ```smbexec``` executes commands by creating and running a service
 
 By default CME will fail over to a different execution method if one fails. It attempts to execute commands in the following order:
 
