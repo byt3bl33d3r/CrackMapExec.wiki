@@ -16,6 +16,5 @@ Use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to
 ~# apt-get install virtualenvwrapper
 ~# source /usr/share/virtualenvwrapper/virtualenvwrapper.sh
 ~# mkvirtualenv CME
-(CME) #~ pip install git+https://github.com/CoreSecurity/impacket
 (CME) #~ pip install crackmapexec
 ```
