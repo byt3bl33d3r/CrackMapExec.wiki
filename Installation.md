@@ -1,8 +1,8 @@
-#Installation
+# Installation
 
 1. [Kali/Debian/Ubuntu](#kalidebianubuntu)
 
-#Kali/Debian/Ubuntu
+# Kali/Debian/Ubuntu
 - **Install Core Dependencies**
 ```
 apt-get install -y libssl-dev libffi-dev python-dev build-essential
