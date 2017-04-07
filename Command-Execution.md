@@ -1,9 +1,9 @@
-#Command Execution
+# Command Execution
 Executing commands on a windows system requires Administrator credentials, CME automatically tells you if the credential set you're using has admin access to a host by appending '(Pwn3d!)' to the output when authentication is successful.
 
 See the [Credential](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials) section for details on how to use credentials.
 
-#Execution Methods
+# Execution Methods
 
 CME has three different command execution methods:
 
@@ -19,7 +19,7 @@ By default CME will fail over to a different execution method if one fails. It a
 
 If you want to force CME to use only one execution method you can specify which one using the ```--exec-method``` flag.
 
-#Executing commands
+# Executing commands
 
 In the following example, we try to execute ```whoami``` on the target using the ```-x``` flag:
 
