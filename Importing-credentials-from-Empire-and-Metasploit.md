@@ -1,8 +1,8 @@
-#Importing credentials from Empire and Metasploit
+# Importing credentials from Empire and Metasploit
 
 CME is very much meant to be the 'glue' between Exploit/Post-Exploitation frameworks. With this in mind a lot of features have been added to make it as easy as possible to import credentials and information from Empire and Metasploit.
 
-#Importing credentials from Empire
+# Importing credentials from Empire
 
 The ```cmedb``` command line script can directly import credentials stored in Empire's database using  it's RESTful API, making re-playing dumped credentials from Empire seamless. More information about the ```cmedb``` script and CME's database can be found [here](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-the-Database):
 
@@ -53,6 +53,6 @@ Credentials:
 
 cmedb > 
 ```
-#Importing credentials from Metasploit
+# Importing credentials from Metasploit
 
 Coming Soon
