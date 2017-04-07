@@ -1,4 +1,4 @@
-#Using Payload Modules
+# Using Payload Modules
 
 As of v3.1, the way modules are loaded and used has changed in an effort to make CME more portable and to enable it to be packaged.
 
@@ -20,7 +20,7 @@ Use the ```-L``` flag to view available modules, it will show the names and a sh
 06-05-2016 14:08:03 [*] KTHXBYE!
 ```
 
-#Using a module
+# Using a module
 Simply specify the module name with the ```-M``` flag:
 ```
 #~ crackmapexec 192.168.10.11 -u Administrator -p 'P@ssw0rd' -M mimikatz
@@ -39,7 +39,7 @@ Simply specify the module name with the ```-M``` flag:
 06-05-2016 14:14:16 [*] KTHXBYE!
 ```
 
-#Viewing module options
+# Viewing module options
 
 Use the ```-M``` flag to specify the module and the ```--show-options``` argument to view the module's supported options:
 
@@ -52,7 +52,7 @@ Use the ```-M``` flag to specify the module and the ```--show-options``` argumen
 06-05-2016 14:10:33 [*] KTHXBYE!
 ```
 
-#Using module options
+# Using module options
 
 Module options are specified with the ```-o``` flag. All options are specified in the form of KEY=value (msfvenom style)
 
