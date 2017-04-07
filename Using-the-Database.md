@@ -1,9 +1,9 @@
-#Using the Database
+# Using the Database
 CME automatically stores all used/dumped credentials in it's database which is setup on first run. The database file is located at ```~/.cme/cme.db```.
 
 CME also correlates which credential set has admin access over which host and vice-versa. This information is logged to the database as well.
 
-#Querying the database
+# Querying the database
 CME ships with a secondary command line script ```cmedb``` which makes it easier to query the back-end database. Typing the command ```cmedb``` will drop you into a command shell:
 
 ```
