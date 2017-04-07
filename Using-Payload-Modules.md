@@ -2,7 +2,7 @@
 
 As of v3.1, the way modules are loaded and used has changed in an effort to make CME more portable and to enable it to be packaged.
 
-#Viewing available modules
+# Viewing available modules
 Use the ```-L``` flag to view available modules, it will show the names and a short description of each module:
 ```
 #~ crackmapexec -L
