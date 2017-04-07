@@ -20,8 +20,7 @@ pip install crackmapexec
 Use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to install CME in a python [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs):
 
 ```
-~# apt-get install virtualenvwrapper
-~# source /usr/share/virtualenvwrapper/virtualenvwrapper.sh
-~# mkvirtualenv CME
-(CME) #~ pip install crackmapexec
+#~ git clone https://github.com/byt3bl33d3r/CrackMapExec
+#- cd CrackMapExec && git submodule init && git submodule update --recursive
+#~ python setup.py install
 ```
