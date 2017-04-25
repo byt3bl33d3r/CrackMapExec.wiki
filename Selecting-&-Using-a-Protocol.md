@@ -5,7 +5,7 @@ This also allows to extend CME's functionality beyond Active Directory ;)
 TL;DR To use a specific protocol run ```cme <protocol> <protocol_options>```
 
 # Viewing Available Protocols
-Running ```cme --help``` will list general options and protocols that are available at the time of writing  (Notice the 'protocols' section below):
+Running ```cme --help``` will list general options and protocols that are available (Notice the 'protocols' section below):
 
 ```
 #~ cme --help
