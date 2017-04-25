@@ -1,4 +1,4 @@
-# Using Payload Modules
+# Using Modules
 
 As of v3.1, the way modules are loaded and used has changed in an effort to make CME more portable and to enable it to be packaged.
 
