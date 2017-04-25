@@ -21,3 +21,25 @@ crackmapexec <protocol> 172.16.0.1/24 -id 1
 ```
 
 See the [database](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-the-Database) wiki page for more information on CME's database.
+
+# Brute Forcing & Password Spraying
+
+All protocols support brute-forcing and password spraying.
+For details on brute-forcing/password spraying with a specific protocol, see the appropriate wiki section. 
+
+By specifying a file or multiple values CME will automatically brute-force SMB logins for all targets:
+
+Examples:
+
+```
+crackmapexec <protocol> 172.16.0.1/24 -u username1 -p password1 password2
+```
+```
+crackmapexec <protocol> 172.16.0.1/24 -u username1 username2 -p password1
+```
+```
+crackmapexec <protocol> 172.16.0.1/24 -u ~/file_containing_usernames -p ~/file_containing_passwords
+```
+```
+crackmapexec <protocol> 172.16.0.1/24 -u ~/file_containing_usernames -H ~/file_containing_ntlm_hashes
+```
