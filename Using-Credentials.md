@@ -14,13 +14,12 @@ crackmapexec <protocol> <target(s)> -u username -p password
 crackmapexec <protocol> <target(s)> -u username -p 'Admin!123@'
 ```
 # Using a credential set from the database
-By specifying the credential ID with the ```-id``` flag you can use any credential set that's been stored in the database (saves a lot of typing):
+
+By specifying a credential ID (or multiple credential IDs) with the ```-id``` flag CME will automatically pull that credential from the back-end database and use it to authenticate (saves a lot of typing):
 
 ```
 crackmapexec <protocol> <target(s)> -id <cred ID(s)>
 ```
-
-See the [database](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-the-Database) wiki page for more information on CME's database.
 
 # Brute Forcing & Password Spraying
 
