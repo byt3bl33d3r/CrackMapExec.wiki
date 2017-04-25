@@ -3,7 +3,7 @@
 Every protocol supports using credentials in one form or another. 
 For details on using credentials with a specific protocol, see the appropriate wiki section. 
 
-Generally speaking, to use credentials, you can run one of the following commands:
+Generally speaking, to use credentials, you can run the following commands:
 
 ```
 crackmapexec <protocol> 172.16.0.1/24 -u username -p password
