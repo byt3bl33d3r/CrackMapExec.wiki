@@ -27,7 +27,7 @@ See the [database](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-the-Da
 All protocols support brute-forcing and password spraying.
 For details on brute-forcing/password spraying with a specific protocol, see the appropriate wiki section. 
 
-By specifying a file or multiple values CME will automatically brute-force SMB logins for all targets:
+By specifying a file or multiple values CME will automatically brute-force logins for all targets using the specified protocol:
 
 Examples:
 
