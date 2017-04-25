@@ -17,5 +17,5 @@ crackmapexec <protocol> 192.168.1.0-28 10.0.0.1-67
 ```
 
 ```
-~# crackmapexec <protocol> ~/targets.txt
+crackmapexec <protocol> ~/targets.txt
 ```
