@@ -7,7 +7,7 @@
 3. [Selecting & Using a Protocol](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Selecting-&-Using-a-Protocol)
 4. [Target Formats](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Target-Formats)
 5. [Using Credentials](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials)
-6. [Using Modules](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Payload-Modules)
+6. [Using Modules](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Modules)
 
 # SMB Protocol
 1. [Using Credentials, NULL Sessions, PtH attacks](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Sessions,-PtH-Attacks)
