@@ -48,7 +48,7 @@ Serrrrrrcuuurrrty?
 
 # Viewing Protocol options
 Run ```cme <protocol> --help``` to view the options the specified protocol supports.
-For example to view all of the smb protocol options:
+For example to view all of the SMB protocol options:
 ```
 #~ cme smb --help
 usage: cme smb [-h] [-id CRED_ID [CRED_ID ...]] [-u USERNAME [USERNAME ...]]
