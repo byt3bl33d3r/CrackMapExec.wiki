@@ -4,7 +4,7 @@
 # Getting Started
 1. [Installation](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Installation)
 2. [Log(s) location](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Logs)
-3. [Selecting & Using a Protocol](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-a-Protocol)
+3. [Selecting & Using a Protocol](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Selecting-&-Using-a-Protocol)
 4. [Target Formats](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Target-Formats)
 5. [Using Credentials](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials)
 6. [Using Modules](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Payload-Modules)
