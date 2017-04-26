@@ -47,3 +47,10 @@ As you can see by the prompt, we are now in the workspace called 'test' and usin
 Every protocol database has its own set of commands, you can run ```help``` to view available commands. 
 
 Please refer to the appropriate wiki section for details and usage of a specific protocol's database.
+
+To switch protocol database:
+```
+cmedb (default)(smb) > back
+cmedb (default) >proto http
+cmedb (default)(http) > 
+```
