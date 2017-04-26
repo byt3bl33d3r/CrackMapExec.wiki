@@ -8,10 +8,11 @@
 4. [Target Formats](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Target-Formats)
 5. [Using Credentials](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials)
 6. [Using Modules](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Modules)
+7. [Database General Usage](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-the-Database)
 
 # SMB Protocol
 1. [Using Credentials, NULL Sessions, PtH attacks](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Sessions,-PtH-Attacks)
-2. [Using the Database](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-the-Database)
+2. [Using the SMB Database](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-the-Database)
 3. [Importing credentials from Empire & Metasploit](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Importing-credentials-from-Empire-and-Metasploit)
 4. [Getting Shells](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Getting-Shells-101)
 5. [Command Execution](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Command-Execution)
