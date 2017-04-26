@@ -21,7 +21,7 @@ The default workspace name is called 'default' (as represented within the prompt
 
 To create a workspace:
 ```
-cmedb (default) >workspace create test
+cmedb (default) > workspace create test
 [*] Creating workspace 'test'
 [*] Initializing HTTP protocol database
 [*] Initializing SMB protocol database
@@ -31,7 +31,7 @@ cmedb (test) >
 
 To switch workspace:
 ```
-cmedb (test) >workspace default
+cmedb (test) > workspace default
 cmedb (default) >
 ```
 
@@ -39,7 +39,7 @@ cmedb (default) >
 To access a protocol's database simply run ```proto <protocol>```, for example:
 
 ```
-cmedb (test) >proto smb
+cmedb (test) > proto smb
 cmedb (test)(smb) > 
 ```
 
