@@ -2,7 +2,7 @@
 
 CME automatically stores all used/dumped credentials (along with other information) in it's database which is setup on first run.
 
-As of CME v4 each protocol has it's own database which makes things much more sane and allows for some awesome possibilities. Additionally, v4 introduces workspaces (similar ro Metasploit).
+As of CME v4 each protocol has it's own database which makes things much more sane and allows for some awesome possibilities. Additionally, v4 introduces workspaces (similar to Metasploit).
 
 For details and usage of a specific protocol's database see the appropriate wiki section.
 
