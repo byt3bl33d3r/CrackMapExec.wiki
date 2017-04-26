@@ -39,7 +39,7 @@ protocols:
   available protocols
 
   {http,smb,mssql}
-    http             own stuff using HTTP(S)o
+    http             own stuff using HTTP(S)
     smb              own stuff using SMB and/or Active Directory
     mssql            own stuff using MSSQL and/or Active Directory
 
