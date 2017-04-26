@@ -16,5 +16,5 @@ You can log in with a null session by using '' as the username and/or password
 Examples:
 
 ```
-crackmapexec smb <target(s)>-u '' -p ''
+crackmapexec smb <target(s)> -u '' -p ''
 ```
