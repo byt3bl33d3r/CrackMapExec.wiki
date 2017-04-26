@@ -50,7 +50,7 @@ Please refer to the appropriate wiki section for details and usage of a specific
 
 To switch protocol database:
 ```
-cmedb (default)(smb) > back
-cmedb (default) >proto http
-cmedb (default)(http) > 
+cmedb (test)(smb) > back
+cmedb (test) > proto http
+cmedb (test)(http) > 
 ```
