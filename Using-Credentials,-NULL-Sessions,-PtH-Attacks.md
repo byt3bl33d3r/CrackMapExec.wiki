@@ -9,7 +9,7 @@ crackmapexec smb <target(s)> -u username -H LMHASH:NTHASH
 crackmapexec smb <target(s)> -u username -H NTHASH
 ```
 
-# Null Sessions
+# NULL Sessions
 
 You can log in with a null session by using '' as the username and/or password
 
