@@ -44,4 +44,4 @@ cmedb (test)(smb) >
 ```
 
 As you can see by the prompt, we are now in the workspace called 'test' and using the SMB protocol's database.
-Every protocol has its own set of commands, please refer to the appropriate wiki section for details and usage of a specific protocol's database.
+Every protocol database has its own set of commands, please refer to the appropriate wiki section for details and usage of a specific protocol's database.
