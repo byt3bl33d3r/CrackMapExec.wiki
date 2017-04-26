@@ -14,8 +14,8 @@ For example to view all modules for the SMB protocol:
 [*] met_inject                Downloads the Meterpreter stager and injects it into memory
 [*] get_keystrokes            Logs keys pressed, time and the active window
 [*] empire_exec               Uses Empire's RESTful API to generate a launcher for the specified listener and executes it
--- SNIP --
 
+-- SNIP --
 ```
 
 # Using a module
