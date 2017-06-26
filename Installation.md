@@ -40,7 +40,6 @@ It is highly reccomended to use [virtualenvwrapper](https://virtualenvwrapper.re
 ```
 
 # Arch Linux
-## Install CME
 
 It is highly reccomended to use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to install CME in a python [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs)
 
