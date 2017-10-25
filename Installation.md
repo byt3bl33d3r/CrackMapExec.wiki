@@ -25,7 +25,7 @@ It is highly reccomended to use [pipenv](https://docs.pipenv.org/) to install CM
 
 # Debian/Ubuntu
 
-It is highly reccomended to use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to install CME in a python [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs)
+It is highly reccomended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
 
 - **Latest Stable Version**
 ```
@@ -45,7 +45,7 @@ It is highly reccomended to use [virtualenvwrapper](https://virtualenvwrapper.re
 
 # Arch Linux
 
-It is highly reccomended to use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to install CME in a python [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs)
+It is highly reccomended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
 
 - **Latest Stable Version**
 ```
