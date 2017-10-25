@@ -21,3 +21,6 @@
 
 # HTTP Protocol
 
+# SSH Protocol
+
+# WinRM Protocol
