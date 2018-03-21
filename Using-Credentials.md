@@ -9,12 +9,16 @@ Generally speaking, to use credentials, you can run the following commands:
 crackmapexec <protocol> <target(s)> -u username -p password
 ```
 
-**Note**: When using usernames or passwords that contain special symbols, wrap them in single quotes to make your shell interpret them as a string.
+**Note 1**: When using usernames or passwords that contain special symbols, wrap them in single quotes to make your shell interpret them as a string.
 
 Example:
 ```
 crackmapexec <protocol> <target(s)> -u username -p 'Admin!123@'
 ```
+**Note 2**: Due to a [bug](https://bugs.python.org/issue9334) in Python's argument parsing library, credentials beginning with a dash (`-`) will throw the following error message: `expected at least one argument`. To get around this, specify the credentials by using the 'long' argument format (note the `=` sign):
+
+`crackmapexec <protocol> <target(s)> -u='-username' -p='-Admin!123@'`
+
 # Using a credential set from the database
 
 By specifying a credential ID (or multiple credential IDs) with the ```-id``` flag CME will automatically pull that credential from the back-end database and use it to authenticate (saves a lot of typing):
