@@ -15,7 +15,7 @@ Example:
 ```
 crackmapexec <protocol> <target(s)> -u username -p 'Admin!123@'
 ```
-**Note 2**: Due to a [bug](https://bugs.python.org/issue9334) in Python's argument parsing library, credentials beginning with a dash (`-`) will throw the following error message: `expected at least one argument`. To get around this, specify the credentials by using the 'long' argument format (note the `=` sign):
+**Note 2**: Due to a [bug](https://bugs.python.org/issue9334) in Python's argument parsing library, credentials beginning with a dash (`-`) will throw an `expected at least one argument` error message. To get around this, specify the credentials by using the 'long' argument format (note the `=` sign):
 
 `crackmapexec <protocol> <target(s)> -u='-username' -p='-Admin!123@'`
 
