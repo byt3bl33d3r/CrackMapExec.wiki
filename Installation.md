@@ -4,6 +4,11 @@
 3. [Arch Linux](#arch-linux)
 4. [Mac OSX](#mac-osx)
 
+**Important**
+
+In all of the Bleeding-Edge install instructions, please note the `--recursive` flag when passed to the `git clone` command. This automatically downloads all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
+
+
 # Kali
 
 - **Latest Stable Version**
@@ -13,7 +18,7 @@
 
 - **Bleeging-Edge**
 
-It is highly reccomended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
+It is highly recommended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
 
 ```
 #~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
