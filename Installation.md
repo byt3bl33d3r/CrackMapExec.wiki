@@ -4,9 +4,9 @@
 3. [Arch Linux](#arch-linux)
 4. [Mac OSX](#mac-osx)
 
-## Important
+# Important
 
-In all of the Bleeding-Edge install instructions, please note the `--recursive` flag when passed to the `git clone` command. This automatically downloads all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
+In all of the following Bleeding-Edge install instructions, please note the `--recursive` flag passed to the `git clone` command. This flag will automatically download all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
 
 
 # Kali
