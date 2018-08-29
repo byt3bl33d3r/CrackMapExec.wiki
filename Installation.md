@@ -6,7 +6,7 @@
 
 # Important
 
-In all of the following Bleeding-Edge install instructions, please note the `--recursive` flag passed to the `git clone` command. This flag will automatically download all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
+In all of the following Bleeding-Edge install instructions, please note the `--recursive` flag passed to the `git clone` command. This flag will make `git` automatically download all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
 
 
 # Kali
