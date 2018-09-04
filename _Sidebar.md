@@ -17,10 +17,12 @@
 4. [Getting Shells](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Getting-Shells-101)
 5. [Command Execution](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Command-Execution)
 
+# Command Reference Pages
+1. [SMB](https://github.com/byt3bl33d3r/CrackMapExec/wiki/SMB-Command-Reference)
+2. [HTTP](https://github.com/byt3bl33d3r/CrackMapExec/wiki/HTTP-Command-Reference)
+
+# TODO
 # MSSQL Protocol
-
 # HTTP Protocol
-
 # SSH Protocol
-
 # WinRM Protocol
