@@ -22,7 +22,6 @@
 2. [HTTP](https://github.com/byt3bl33d3r/CrackMapExec/wiki/HTTP-Command-Reference)
 
 # TODO
-# MSSQL Protocol
-# HTTP Protocol
-# SSH Protocol
-# WinRM Protocol
+MSSQL Reference   
+SSH Reference   
+WinRM Reference   
