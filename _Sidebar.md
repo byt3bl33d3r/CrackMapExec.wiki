@@ -20,8 +20,8 @@
 # Command References
 1. [SMB](https://github.com/byt3bl33d3r/CrackMapExec/wiki/SMB-Command-Reference)
 2. [HTTP](https://github.com/byt3bl33d3r/CrackMapExec/wiki/HTTP-Command-Reference)
-2. [SSH](https://github.com/byt3bl33d3r/CrackMapExec/wiki/SSH-Command-Reference)
+3. [SSH](https://github.com/byt3bl33d3r/CrackMapExec/wiki/SSH-Command-Reference)
+4. [WINRM](https://github.com/byt3bl33d3r/CrackMapExec/wiki/WINRM-Command-Reference)
 
 # TODO
-MSSQL Reference    
-WinRM Reference   
+MSSQL Reference     
