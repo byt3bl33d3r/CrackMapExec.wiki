@@ -22,6 +22,5 @@
 2. [HTTP](https://github.com/byt3bl33d3r/CrackMapExec/wiki/HTTP-Command-Reference)
 3. [SSH](https://github.com/byt3bl33d3r/CrackMapExec/wiki/SSH-Command-Reference)
 4. [WINRM](https://github.com/byt3bl33d3r/CrackMapExec/wiki/WINRM-Command-Reference)
-
-# TODO
-MSSQL Reference     
+5. [WINRM](https://github.com/byt3bl33d3r/CrackMapExec/wiki/MSSQL-Command-Reference)
+  
