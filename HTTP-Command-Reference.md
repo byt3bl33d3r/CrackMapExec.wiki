@@ -1,6 +1,8 @@
-# HTTP: Command Reference
-Updated: 8/29/18   
-CME Version:4.0.1dev  
+# <del>HTTP: Command Reference</del>
+Updated: 04/29/20   
+CME Version:5.0.1dev  
+
+**This module has been deleted on version 5 of CME**
    
 
 The following use cases assume you have a Kali Linux host connected to an internal network.  
