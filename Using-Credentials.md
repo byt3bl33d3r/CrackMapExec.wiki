@@ -27,6 +27,22 @@ By specifying a credential ID (or multiple credential IDs) with the ```-id``` fl
 crackmapexec <protocol> <target(s)> -id <cred ID(s)>
 ```
 
+# Multi-domain environment 
+
+https://github.com/byt3bl33d3r/CrackMapExec/issues/243
+
+You can use CME with mulitple domain environment 
+
+```
+crackmapexec <protocol> <target(s)> -p FILE -u password
+```
+
+Where FILE is a file with usernames in this format
+```
+DOMAIN1\user
+DOMAIN2\user
+```
+
 # Brute Forcing & Password Spraying
 
 All protocols support brute-forcing and password spraying.
