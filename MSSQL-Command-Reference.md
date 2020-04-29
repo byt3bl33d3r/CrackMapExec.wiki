@@ -14,7 +14,7 @@ You can use two methods to authenticate to the MSSQL: `windows` or `normal` (def
 ```
 #~ cme mssql 10.10.10.52 -u james -p 'J@m3s_P@ssW0rd!'
 ```
-2. Without SMB port close, add the flag `-d DOMAIN`
+2. With SMB port close, add the flag `-d DOMAIN`
 ```
 #~ cme mssql 10.10.10.52 -u james -p 'J@m3s_P@ssW0rd!' -d HTB
 ```
