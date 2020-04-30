@@ -43,6 +43,7 @@ WINRM       192.168.255.131 5985   ROGER            [+] GOLD\bonclay:Password@12
 ```
 
 **Note**: By default CME will exit after a successful login is found. Using the `--continue-on-success` flag will continue spraying even after a valid password is found. Usefull for spraying a single password against a large user list.
+
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Execute Command
