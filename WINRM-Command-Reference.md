@@ -31,7 +31,7 @@ WINRM       192.168.255.131 5985   192.168.255.131  [+] GOLD\user:password (Pwn3
 ## Password spraying (without bruteforce)
 
 ```
-#~ cme winrm 192.168.1.0/24 -u userfile -p passwordfile
+#~ cme winrm 192.168.1.0/24 -u userfile -p passwordfile --no-bruteforce
 ```
 
 Expected Results:
