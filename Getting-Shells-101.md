@@ -1,5 +1,12 @@
+# /!\ Currently not working, we need your help
+---
+
+> https://github.com/byt3bl33d3r/CrackMapExec/issues/357
+
+
 # Getting Shells 101
 We all love shells and that's why CME makes it as easy as possible to get them! There really is something magical about shelling a /24
+
 
 # Empire Agent
 We can use the ```empire_exec``` module to execute an Empire Agent's initial stager. In the background, the module connects to Empire's RESTful API, generates a launcher for the specified listener and executes it.
