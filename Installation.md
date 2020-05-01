@@ -37,31 +37,21 @@ It is highly recommended to use [pipenv](https://docs.pipenv.org/) to install CM
 
 ```
 #~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
-#~ pip install --user pipenv
 #~ git clone --recursive https://github.com/byt3bl33d3r/CrackMapExec
-#~ cd CrackMapExec && pipenv install
-#~ pipenv shell
-#~ python setup.py install
+#~ cd CrackMapExec
+#~ python3 setup.py install
 ```
 
 ## Debian/Ubuntu
 
 It is highly reccomended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
 
-- **Latest Stable Version**
-```
-#~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
-#~ pip install crackmapexec
-```
-
 - **Bleeging-Edge**
 ```
 #~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
-#~ pip install --user pipenv
 #~ git clone --recursive https://github.com/byt3bl33d3r/CrackMapExec
-#~ cd CrackMapExec && pipenv install
-#~ pipenv shell
-#~ python setup.py install
+#~ cd CrackMapExec
+#~ python3 setup.py install
 ```
 
 ## Arch Linux
@@ -75,11 +65,9 @@ pip install crackmapexec
 
 - **Bleeging-Edge**
 ```
-#~ pip install --user pipenv
 #~ git clone --recursive https://github.com/byt3bl33d3r/CrackMapExec
-#~ cd CrackMapExec && pipenv install
-#~ pipenv shell
-#~ python setup.py install
+#~ cd CrackMapExec
+#~ python3 setup.py install
 ```
 
 ## Mac OSX
