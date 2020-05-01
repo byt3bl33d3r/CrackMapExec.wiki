@@ -26,11 +26,6 @@ In all of the following Bleeding-Edge install instructions, please note the `--r
 
 ## Kali
 
-- **Latest Stable Version**
-```
-#~ apt-get install crackmapexec
-```
-
 - **Bleeging-Edge**
 
 It is highly recommended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
