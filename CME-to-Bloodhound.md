@@ -1,7 +1,7 @@
-Sending credentials to Bloodhound
+CME to Bloodhound
 ===
 
-Using the module `bh_owned` from [@Pixis](https://twitter.com/hackanddo) you can send all credentials found by CME to Bloodhound to set them as _owned_ in Bloodhound.
+Using the module `bh_owned` from [@Pixis](https://twitter.com/hackanddo) you can Set pwned computer as owned in Bloodhound.
 
 ```
 cme smb <ip> -u <user> -p <password> -M bh_owned -o PASS=<bloodhound_password>
@@ -21,7 +21,7 @@ cme smb 127.0.0.1 -M bh_owned --options
             PASS           Password for Neo4j database (default: 'neo4j')
 ```
 
-**Note**: Using the module LSASSY to dump lsass remotely you can already achieved that behavior
+**Note**: Using the module LSASSY to dump lsass remotely you can send all credentials found by LSASSY to bloodhound
 
 ```
 cme smb 127.0.0.1 -M lsassy --options
