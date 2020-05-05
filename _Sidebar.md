@@ -10,7 +10,7 @@
 6. [Using Kerberos](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Kerberos)
 7. [Using Modules](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Modules)
 8. [Database General Usage](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Database-General-Usage)
-9. [Sending credentials to Bloodhound](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Sending-credentials-to-Bloodhound)
+9. [CME to Bloodhound](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Sending-credentials-to-Bloodhound)
 
 # SMB Protocol
 1. [Using Credentials, NULL Sessions, PtH attacks](https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Sessions,-PtH-Attacks)
