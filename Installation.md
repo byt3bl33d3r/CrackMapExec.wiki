@@ -14,7 +14,7 @@ Go to the actions tab (at the top of the repo), click on the latest build and do
 
 # Installing from Source
 
-1. [Kali](#kali)
+1. [Kali / Parrot](#kali)
 2. [Debian/Ubuntu](#debianubuntu)
 3. [Arch Linux](#arch-linux)
 4. [Mac OSX](#mac-osx)
@@ -24,11 +24,9 @@ Go to the actions tab (at the top of the repo), click on the latest build and do
 In all of the following Bleeding-Edge install instructions, please note the `--recursive` flag passed to the `git clone` command. This flag will make `git` automatically download all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
 
 
-## Kali
+## Kali / Parrot
 
-- **Bleeging-Edge**
-
-It is highly recommended to use [pipenv](https://github.com/pypa/pipenv) to install CME so it's dependencies don't create conflicts with your system packages. 
+Note: It is recommended to use [pipenv](https://github.com/pypa/pipenv) to install CME so it's dependencies don't create conflicts with your system packages. 
 
 ```
 #~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
