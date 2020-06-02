@@ -28,7 +28,7 @@ In all of the following Bleeding-Edge install instructions, please note the `--r
 
 - **Bleeging-Edge**
 
-It is highly recommended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
+It is highly recommended to use [pipenv](https://github.com/pypa/pipenv) to install CME so it's dependencies don't create conflicts with your system packages. 
 
 ```
 #~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
@@ -39,7 +39,7 @@ It is highly recommended to use [pipenv](https://docs.pipenv.org/) to install CM
 
 ## Debian/Ubuntu
 
-It is highly reccomended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
+It is highly reccomended to use [pipenv](https://github.com/pypa/pipenv) to install CME so it's dependencies don't create conflicts with your system packages. 
 
 - **Bleeging-Edge**
 ```
@@ -67,7 +67,7 @@ pip install crackmapexec
 
 ## Mac OSX
 
-It is highly reccomended to use [pipenv](https://docs.pipenv.org/) to install CME so it's dependencies don't create conflicts with your system packages. 
+It is highly reccomended to use [pipenv](https://github.com/pypa/pipenv) to install CME so it's dependencies don't create conflicts with your system packages. 
 
 - **Latest Stable Version**
 ```
