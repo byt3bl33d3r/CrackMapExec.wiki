@@ -5,7 +5,7 @@ CME makes heavy use of the [Impacket](https://github.com/CoreSecurity/impacket) 
 
 Although meant to be used primarily for offensive purposes (e.g. red teams), CME can be used by blue teams as well to assess account privileges, find possible misconfigurations and simulate attack scenarios.
 
-CrackMapExec is developed by [@byt3bl33d3r](https://twitter.com/byt3bl33d3r)
+CrackMapExec is developed by [@byt3bl33d3r](https://twitter.com/byt3bl33d3r) and maintained by [@mpgn](https://twitter.com/mpgn_x64)
 
 
 <p align="center">
