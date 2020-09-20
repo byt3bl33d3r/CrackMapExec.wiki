@@ -14,31 +14,18 @@ Go to the actions tab (at the top of the repo), click on the latest build and do
 
 # Installing from Source
 
-1. [Kali / Parrot](#kali)
-2. [Debian/Ubuntu](#debianubuntu)
-3. [Arch Linux](#arch-linux)
-4. [Mac OSX](#mac-osx)
+**You should only install from source if you intend on making changes to the code and/or submitting a PR**
 
 ## Important
 
 In all of the following Bleeding-Edge install instructions, please note the `--recursive` flag passed to the `git clone` command. This flag will make `git` automatically download all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
 
 
-## Kali / Parrot
+You're going to need to install [Poetry](https://python-poetry.org/docs/#installation) which is what CME uses to manage dependencies.
 
-```
+```console
 #~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
 #~ git clone --recursive https://github.com/byt3bl33d3r/CrackMapExec
 #~ cd CrackMapExec
-#~ python3 setup.py install
-```
-
-## Mac OSX
-
-- **Latest Stable Version**
-```
-#~ apt-get install -y libssl-dev libffi-dev python-dev build-essential
-#~ git clone --recursive https://github.com/byt3bl33d3r/CrackMapExec
-#~ cd CrackMapExec
-#~ python3 setup.py install
+#~ poetry install
 ```
