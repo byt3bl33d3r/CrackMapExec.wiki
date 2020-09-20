@@ -32,7 +32,7 @@ It's highly recommended you use [Pipx](https://github.com/pipxproject/pipx) to i
 #~ pipx install crackmapexec
 ```
 
-# Installing from Source
+## Installing from Source
 
 **You should only install from source if you intend on making changes to the code and/or submitting a PR**
 
