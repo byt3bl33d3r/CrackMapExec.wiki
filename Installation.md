@@ -1,25 +1,42 @@
 # Installation
 
-**You should only install from source if you intend to hack on the source code and/or submit a PR!**
+If you just want to use the tool, you can install CME in a few different ways according to what you find easiest.
 
-If you just intend on using the tool, get the binaries!
+- [Docker](#docker)
+- [Official Binary releases](#binaries)
+- [Python Package](#python-package)
 
-# Binaries
+If you intend on making code changes and/or submitting a Pull Request, see [Installing from source](#installing-from-source)
 
-You should be using the binaries in 99% of the cases as it requires no installation (outside of Python 3 itself).
+## Docker
 
-Go to the actions tab (at the top of the repo), click on the latest build and download the appropriate binary according to your OS.
+`docker pull byt3bl33d3r/crackmapexec`
 
-(Note: you need to be logged into Github in order to download the artifacts)
+Yup. Easy peasy.
+
+## Binaries
+
+- **You need a compatible version of Python 3 installed in order to run the binaries**
+
+For the latest stable binary releases, go [here](https://github.com/byt3bl33d3r/CrackMapExec/releases)
+
+If you want the latest bleeding-edge binaries, **you need to be logged into Github in order to see them and download them:** go to the actions tab (at the top of the repo), click on the latest build and download the appropriate binary according to your OS.
+
+## Python Package
+
+It's highly recommended you use [Pipx](https://github.com/pipxproject/pipx) to install CME as it isolates all its dependencies for you and eliminates 90% of all problems you'll usually encounter while installing it this way.
+
+```console
+#~ python3 -m pip install pipx
+#~ pipx ensurepath
+#~ pipx install crackmapexec
+```
 
 # Installing from Source
 
 **You should only install from source if you intend on making changes to the code and/or submitting a PR**
 
-## Important
-
-In all of the following Bleeding-Edge install instructions, please note the `--recursive` flag passed to the `git clone` command. This flag will make `git` automatically download all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
-
+Please note the `--recursive` flag passed to the `git clone` command. This flag will make `git` automatically download all of the sub-modules CME depends on. Without this flag installation will fail and heads might explode.
 
 You're going to need to install [Poetry](https://python-poetry.org/docs/#installation) which is what CME uses to manage dependencies.
 
