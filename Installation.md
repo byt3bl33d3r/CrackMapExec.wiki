@@ -45,4 +45,5 @@ You're going to need to install [Poetry](https://python-poetry.org/docs/#install
 #~ git clone --recursive https://github.com/byt3bl33d3r/CrackMapExec
 #~ cd CrackMapExec
 #~ poetry install
+#~ poetry run crackmapexec
 ```
